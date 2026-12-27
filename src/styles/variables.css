@@ -1,0 +1,46 @@
+:root {
+  /* Requested Brand Palette */
+  --color-bg-primary: #a9bdce;
+  --color-bg-secondary: #c4d3df;
+  --color-bg-soft: #d5e1ea;
+  --color-bg-mist: #dce6ee;
+  --color-surface-card: #eef3f7;
+  --color-surface-white: #ffffff;
+  --color-text-primary: #14283a;
+  --color-text-secondary: #2e4559;
+  --color-text-muted: #455c70;
+  --color-accent: #720e24;
+  --color-accent-hover: #580a1c;
+  --color-accent-soft: rgba(114, 14, 36, 0.1);
+  --color-footer-bg: #243d52;
+  --color-footer-border: rgba(255, 255, 255, 0.14);
+  --color-hairline: rgba(20, 40, 58, 0.12);
+  --color-hairline-strong: rgba(20, 40, 58, 0.22);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --header-height: 78px;
+
+  /* Radius Scale */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-subtle: 0 8px 24px rgba(20, 40, 58, 0.08);
+  --shadow-card: 0 14px 34px rgba(20, 40, 58, 0.12);
+  --shadow-overlay: 0 24px 60px rgba(20, 40, 58, 0.24);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-med: 320ms;
+  --duration-slow: 600ms;
+}
