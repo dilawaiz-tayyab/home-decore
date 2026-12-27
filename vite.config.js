@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   // Relative base path ensures assets work cleanly on GitHub Pages subdirectories
-  base: './',
+  base: '/home decore/',
   plugins: [react()],
   build: {
     outDir: 'dist',
